@@ -1,0 +1,28 @@
+[
+  {
+    "online": "20",
+    "maxonline": "1000",
+    "color": "007BFF",
+    "x2": "true",
+    "key": "1424",
+    "name": "Test",
+    "firstname": "Test",
+    "secondname": "",
+    "url": "5.182.4.101",
+    "ip": "5.182.4.101",
+    "port": "8881"
+  },
+  {
+    "online": "20",
+    "maxonline": "1000",
+    "color": "39FF14",
+    "x2": "true",
+    "key": "1424",
+    "name": "Black Wow",
+    "firstname": "Black Wow",
+    "secondname": "",
+    "url": "5.182.4.101",
+    "ip": "5.182.4.101",
+    "port": "2369"
+  }
+]
